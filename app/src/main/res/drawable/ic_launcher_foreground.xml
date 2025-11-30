@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:pathData="M24,54 Q18,72 30,90 Q45,102 63,90 Q75,72 69,54 Q60,36 48,36 Q36,36 24,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="24"
+                android:startY="36"
+                android:endX="69"
+                android:endY="90"
+                android:type="linear">
+                <item android:color="#4CAF50" android:offset="0.0" />
+                <item android:color="#45A049" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M36,54 Q42,66 48,72 Q54,66 60,54 Q54,42 48,42 Q42,42 36,54 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,36 Q30,30 36,27 Q42,30 39,36 Q36,39 33,36 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M33,33 Q31,31 34,30 Q37,31 35,33 Q34,34 33,33 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,36 Q60,30 54,27 Q48,30 51,36 Q54,39 57,36 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M57,33 Q59,31 56,30 Q53,31 55,33 Q56,34 57,33 Z" />
+
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M32,32 Q31,31 32,30 Q33,31 32,32 Z" />
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M56,32 Q57,31 56,30 Q55,31 56,32 Z" />
+
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M39,54 Q48,60 57,54" />
+
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M24,60 L18,78 Q15,84 24,84 L30,72 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M72,60 L78,78 Q81,84 72,84 L66,72 Z" />
+
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M18,72 Q12,90 24,96 Q36,102 48,90 Q54,78 48,72 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M66,72 Q72,90 60,96 Q48,102 36,90 Q30,78 36,72 Z" />
+
+    <!-- Small spots on frog body for texture -->
+    <path android:fillColor="#388E3C" android:pathData="M30,48 Q31,46 32,48 Q31,50 30,48 Z" />
+    <path android:fillColor="#388E3C" android:pathData="M54,48 Q55,46 56,48 Q55,50 54,48 Z" />
+    <path android:fillColor="#388E3C" android:pathData="M42,60 Q43,58 44,60 Q43,62 42,60 Z" />
+
+</vector>

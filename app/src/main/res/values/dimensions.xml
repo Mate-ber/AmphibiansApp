@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_horizontal_padding">16dp</dimen>
+    <dimen name="card_list_item_padding">8dp</dimen>
+    <dimen name="amphibian_image_height">200dp</dimen>
+    <dimen name="amphibian_image_corner_radius">8dp</dimen>
+    <dimen name="fab_padding">16dp</dimen>
+    <dimen name="top_app_bar_elevation">0dp</dimen>
+    <dimen name="title_text_size">18sp</dimen>
+    <dimen name="body_text_size">14sp</dimen>
+</resources>

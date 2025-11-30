@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AmphibiansApp</string>
+    <string name="amphibians_title">Amphibians</string>
+    <string name="loading">Loading amphibians...</string>
+    <string name="error_title">Failed to load</string>
+    <string name="error_message">Unable to load amphibian data. Please check your internet connection.</string>
+    <string name="retry_button">Retry</string>
+    <string name="info_button">App information</string>
+    <string name="scroll_to_top">Scroll to top</string>
+    <string name="amphibian_card_format">%1$s - %2$s</string>
+    <string name="amphibian_image_content_description">%1$s image</string>
+    <string name="image_load_error">Failed to load image</string>
+</resources>
